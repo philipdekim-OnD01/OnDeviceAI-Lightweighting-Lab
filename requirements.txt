@@ -1,0 +1,9 @@
+tensorflow
+tensorflow-model-optimization
+numpy
+matplotlib
+opencv-python-headless
+scikit-learn
+ipykernel
+jupyter
+
